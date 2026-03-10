@@ -1,0 +1,102 @@
+{
+  "projectType": "saas",
+  "projectName": "Andrés Manjón Library System",
+  "projectDescription": "A school library management system for tracking books, loans, and student reading activities at C.E.I.P. Andrés Manjón.",
+  "theme": "maple",
+  "primaryColor": "#dc2626",
+  "lightColor": "#fee2e2",
+  "darkColor": "#991b1b",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "installation"]
+          },
+          {
+            "group": "User Roles",
+            "pages": ["roles/admin", "roles/teacher", "roles/student"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/catalog",
+              "features/loans",
+              "features/search",
+              "features/user-management",
+              "features/statistics"
+            ]
+          },
+          {
+            "group": "Book Management",
+            "pages": [
+              "books/categories",
+              "books/adding-books",
+              "books/editing-books",
+              "books/cover-images"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/database",
+              "configuration/environment",
+              "configuration/colors"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Database Schema",
+            "pages": [
+              "api/database/usuario",
+              "api/database/libro",
+              "api/database/prestamo",
+              "api/database/alumnado",
+              "api/database/rol"
+            ]
+          },
+          {
+            "group": "PHP Functions",
+            "pages": [
+              "api/functions/authentication",
+              "api/functions/search",
+              "api/functions/utilities"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Role-based access control (Admin, Teacher, Student)",
+    "Color-coded book categorization system",
+    "Loan tracking with due dates and status",
+    "Multi-field search with accent-insensitive filtering",
+    "Student and teacher dashboards",
+    "Book catalog with pagination",
+    "Statistics and reporting for administrators",
+    "Guest mode for young students"
+  ],
+  "publicApiSurface": [
+    "index.html - Login page",
+    "admin.php - Administrator dashboard",
+    "profesor.php - Teacher dashboard",
+    "estudiante_mayor.php - Student dashboard (grades 3-6)",
+    "estudiante_pequeno.php - Student dashboard (kindergarten-grade 2)",
+    "admin-usuarios.php - User management",
+    "admin-prestamos.php - Loan management",
+    "admin-estadisticas.php - Statistics dashboard",
+    "admin-nuevo-libro.php - Add new book",
+    "admin-editar-libro.php - Edit book",
+    "profesor-prestamo.php - Create loan",
+    "profesor-devolucion.php - Process return",
+    "estudiante_catalogo.php - Browse catalog",
+    "estudiante_mislibros.php - View my loans"
+  ]
+}
